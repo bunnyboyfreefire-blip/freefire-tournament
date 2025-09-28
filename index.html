@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Fire Tournament Registration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: linear-gradient(to right, red, orange);
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    .container {
+      max-width: 500px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #222;
+      border-radius: 10px;
+      box-shadow: 0 0 15px red;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+      font-size: 16px;
+    }
+    button {
+      background: red;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: darkred;
+    }
+    footer {
+      margin-top: 30px;
+      padding: 10px;
+      background: #111;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🔥 Free Fire Tournament 🔥</h1>
+    <p>Date: 2025/10/05 | Time: 7:00 PM 🇱🇰 | 8:30 PM 🇰🇭 | 9:30 PM 🇲🇾 🇵🇭</p>
+  </header>
+
+  <div class="container">
+    <h2>Team Registration</h2>
+    <form id="registerForm">
+      <input type="text" placeholder="Team Name" required>
+      <input type="text" placeholder="Leader Name" required>
+      <input type="text" placeholder="Phone / WhatsApp" required>
+      <input type="email" placeholder="Email Address" required>
+      <select required>
+        <option value="">Select Region</option>
+        <option value="LK">🇱🇰 Sri Lanka</option>
+        <option value="KH">🇰🇭 Cambodia</option>
+        <option value="MY">🇲🇾 Malaysia</option>
+        <option value="PH">🇵🇭 Philippines</option>
+      </select>
+      <button type="submit">Register</button>
+    </form>
+    <p id="successMessage" style="color: lime; display: none;">✅ Registration Successful!</p>
+  </div>
+
+  <footer>
+    <p>Organized by Xenorix E-Sport</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('registerForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('successMessage').style.display = 'block';
+      form.reset();
+    });
+  </script>
+</body>
+</html>
